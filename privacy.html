@@ -1,1 +1,76 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>Privacy Policy - Mythos Vault Publisher</title></head><body><h1>Privacy Policy</h1><p>Effective Date: December 30, 2026</p><p>Mythos Vault Publisher does not collect, sell, or share personal data with third parties. OAuth tokens are stored locally solely for publishing authorized videos to @vaultmythos.</p><p>Contact: heyenginben@gmail.com</p></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Mythos Vault Studio &amp; Publisher</title>
+  <style>
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b0d12; color: #e9edf5; max-width: 860px; margin: 0 auto; padding: 40px 24px 64px; line-height: 1.7; }
+    h1 { color: #f0c36d; font-size: 2rem; margin-bottom: 6px; }
+    h2 { color: #f0c36d; font-size: 1.25rem; margin-top: 32px; border-bottom: 1px solid #252e42; padding-bottom: 6px; }
+    p, li { color: #c7d0e0; }
+    a { color: #6db8ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta { color: #9aa6bd; font-size: 0.92rem; margin-bottom: 28px; }
+    .card { background: #141923; border: 1px solid #252e42; border-radius: 12px; padding: 20px 24px; margin: 20px 0; }
+  </style>
+</head>
+<body>
+  <p><a href="./">&larr; Back to Mythos Vault Studio &amp; Publisher</a></p>
+  <h1>Privacy Policy</h1>
+  <p class="meta"><strong>Effective Date:</strong> December 30, 2026 &middot; <strong>Last Updated:</strong> January 2, 2027</p>
+
+  <div class="card">
+    <p>This Privacy Policy describes how <strong>Mythos Vault Studio &amp; Publisher</strong> (operating the desktop application <code>MythosVaultPoster</code> / <code>MythosVaultPublisher</code>, referred to as "we", "us", or "the Application") collects, uses, stores, and protects information when authorized users connect their social media accounts (including TikTok, YouTube, and Instagram) to publish short-form video content.</p>
+  </div>
+
+  <h2>1. Data Controller &amp; Contact Information</h2>
+  <p>The data controller responsible for the Application is Engin Çelik (Mythos Vault / <code>@vaultmythos</code>). For any privacy questions, data access requests, or deletion inquiries, contact: <a href="mailto:heyenginben@gmail.com">heyenginben@gmail.com</a>.</p>
+
+  <h2>2. Information We Collect and Access</h2>
+  <p>When you authorize the Application through official platform OAuth 2.0 flows, we access only the minimum data required to authenticate your account and publish user-approved videos:</p>
+  <ul>
+    <li><strong>TikTok Account Data (via TikTok Login Kit &amp; Content Posting API v2):</strong> Your TikTok <code>open_id</code>, display name, avatar URL (<code>user.info.basic</code>), creator posting configuration (allowed privacy levels, maximum video duration, and comment/duet/stitch availability via <code>creator_info/query</code>), and OAuth 2.0 access/refresh tokens for uploading drafts or publishing videos (<code>video.upload</code>, <code>video.publish</code>).</li>
+    <li><strong>YouTube Account Data (via YouTube Data API v3):</strong> OAuth 2.0 upload credentials (<code>youtube.upload</code>) used solely to upload and schedule video files and thumbnails to your authorized channel.</li>
+    <li><strong>Instagram Account Data (via Meta Graph API):</strong> Instagram Professional account ID, username, publishing quota status, and OAuth tokens (<code>instagram_basic</code>, <code>instagram_content_publish</code>).</li>
+    <li><strong>Local Media &amp; Publish Logs:</strong> Video files (<code>.mp4</code>), cover images, captions, and returned post identifiers stored locally on your workstation to prevent duplicate uploads.</li>
+  </ul>
+  <p>We do <strong>not</strong> collect passwords, private direct messages, follower lists, payment data, biometric data, or browsing history.</p>
+
+  <h2>3. How We Use Information</h2>
+  <p>We process collected data strictly for the following purposes:</p>
+  <ul>
+    <li>Authenticating the account owner via OAuth 2.0 with PKCE;</li>
+    <li>Displaying creator account identity and allowed privacy/interaction options prior to publishing;</li>
+    <li>Uploading video files, captions, and AI-generated content disclosures initiated or scheduled by the authorized user;</li>
+    <li>Refreshing expired OAuth tokens automatically so scheduled publishing workflows operate reliably;</li>
+    <li>Maintaining a local upload log (<code>published_log.json</code>) to prevent accidental duplicate posts.</li>
+  </ul>
+
+  <h2>4. Data Storage, Security &amp; Zero Third-Party Sharing</h2>
+  <ul>
+    <li><strong>Local-Only Credential Storage:</strong> All OAuth access tokens and refresh tokens are stored locally on the authorized user's encrypted workstation environment and are excluded from version control repositories.</li>
+    <li><strong>Transport Security:</strong> All communications with TikTok, Google/YouTube, and Meta/Instagram servers occur exclusively over TLS/HTTPS.</li>
+    <li><strong>No Sale or Third-Party Sharing:</strong> We never sell, rent, trade, or disclose your personal data or OAuth tokens to third-party advertisers, data brokers, or external analytics providers. Data is transmitted solely to the respective platform APIs (TikTok, YouTube, Meta) at your direction.</li>
+  </ul>
+
+  <h2>5. Third-Party Platform Policies</h2>
+  <p>Your use of connected social platforms remains subject to each platform's own terms and privacy policies, including the <a href="https://www.tiktok.com/legal/page/row/privacy-policy/en" rel="noopener">TikTok Privacy Policy</a>, <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>, and <a href="https://privacycenter.instagram.com/policy/" rel="noopener">Meta Privacy Policy</a>.</p>
+
+  <h2>6. Data Retention, Revocation &amp; Deletion</h2>
+  <ul>
+    <li><strong>Retention:</strong> OAuth tokens are retained locally only while your integration remains active.</li>
+    <li><strong>Immediate Revocation:</strong> You may revoke the Application's access at any time directly from your TikTok app settings (<em>Settings and privacy &rarr; Security and permissions &rarr; Apps and services permissions</em>), Google Account Security settings, or Instagram Website Permissions, or by deleting your local token file.</li>
+    <li><strong>Data Deletion Requests:</strong> Deleting local token files immediately erases stored credentials. You may also request confirmation or assistance with data deletion at any time by emailing <a href="mailto:heyenginben@gmail.com">heyenginben@gmail.com</a>; requests are fulfilled within 7 calendar days.</li>
+  </ul>
+
+  <h2>7. Your Privacy Rights (GDPR / KVKK / CCPA)</h2>
+  <p>Depending on your jurisdiction (including the EEA, UK, Turkey under KVKK No. 6698, and California), you have the right to request access to, rectification of, erasure of, restriction of processing of, or portability of your personal data, and to withdraw consent at any time without affecting prior lawful processing. To exercise these rights, contact <a href="mailto:heyenginben@gmail.com">heyenginben@gmail.com</a>.</p>
+
+  <h2>8. Children's Privacy</h2>
+  <p>The Application is a professional creator publishing tool and is not directed to individuals under the age of 18 (or the minimum age of digital consent in the applicable jurisdiction). We do not knowingly collect personal information from minors.</p>
+
+  <h2>9. Changes to This Privacy Policy</h2>
+  <p>We may update this Privacy Policy periodically to reflect changes in API requirements or applicable regulations. Material updates will be reflected by updating the "Last Updated" date at the top of this page.</p>
+</body>
+</html>
